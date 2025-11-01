@@ -10,10 +10,6 @@ Este índice recopila las notas de versión de Quiz App publicadas en la Wiki. P
 
 - [[Releases/2.0.2]] — PR: https://github.com/kubaliski/quiz_app/pull/XXXX
 
-> Sustituye `XXXX` por el número real de la PR asociada a la versión. Si aún no hay PR pública, deja la referencia como "PR: por publicar".
-
-> Si la página de una versión aún no existe, créala usando la plantilla sugerida más abajo.
-
 ---
 
 ## Plantilla sugerida para una versión
@@ -49,5 +45,5 @@ Breve descripción de los cambios clave de esta versión.
 
 ---
 
-Última actualización: 2025-11-01
+Última actualización: 01-11-2025
 
