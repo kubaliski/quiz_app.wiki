@@ -81,7 +81,7 @@ Contacto/feedback: abre un issue en el repositorio.
 
 ---
 
-## 📄 Licencia
+## Licencia
 
 - Ver licencia: https://github.com/kubaliski/quiz_app/blob/main/LICENSE
 
