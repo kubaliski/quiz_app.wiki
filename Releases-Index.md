@@ -9,7 +9,7 @@ Este índice recopila las notas de versión de Quiz App publicadas en la Wiki. P
 ## Versiones
 
 - [[Releases/2.0.2]] — PR: https://github.com/kubaliski/quiz_app/pull/117
-
+- [[Releases/2.0.3]] — PR: https://github.com/kubaliski/quiz_app/pull/127
 ---
 
 ## Plantilla sugerida para una versión
