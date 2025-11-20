@@ -5,7 +5,7 @@ Estandarización visual completa con la nueva paleta de marca (`#1EA896`) y ampl
 
 ## Cambios
 
-### Producto / UX/UI (PR #126)
+### Producto / UX/UI (PR #125)
 - Sustitución de todos los tonos indigo/morado por el color principal de marca en botones, enlaces, bloques destacados, banners, fondos y bordes.
 - Mejor contraste y legibilidad en modo claro y oscuro.
 - Refactorización de utilidades CSS, migración a Tailwind y variables CSS, unificación de tokens de color.
@@ -13,13 +13,14 @@ Estandarización visual completa con la nueva paleta de marca (`#1EA896`) y ampl
 - Limpieza de reglas redundantes y eliminación de `!important` innecesarios.
 - Componentes afectados: botones, enlaces, breadcrumbs, banners, tarjetas, formularios, toasts, configuración global de Tailwind y tokens.
 
-### Contenido educativo (PR #127)
-- Añadidos 4 módulos nuevos (10 preguntas cada uno) en:
+### Contenido educativo (PR #126 | PR #128)
+- Añadidos 5 módulos nuevos en:
   - Entorno Servidor (U5): MVC y APIs Restful
   - Entorno Cliente (U5): Servicios web, integración y APIs
   - Diseño de Interfaces (U5): Informes, documentación y contenido multimedia
   - Despliegue de Aplicaciones Web (U5): Servidores y aplicaciones de despliegue
-- Total preguntas añadidas: 40
+  - Módulo Profesional Optativo II (U5): Servicios de Computo
+- Total preguntas añadidas: 55
 - Todas las preguntas incluyen explicación detallada.
 - Corrección de respuestas y explicaciones que estaban mal en la app oficial:
   - Ejemplo:  
@@ -47,4 +48,4 @@ Estandarización visual completa con la nueva paleta de marca (`#1EA896`) y ampl
 - La estructura de archivos y convenciones se mantienen según el estándar del proyecto.
 
 ## Enlaces útiles
-- PRs destacados: #125, #126
+- PRs destacados: #125, #126 , #128
