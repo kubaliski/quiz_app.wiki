@@ -14,7 +14,7 @@ Este espacio centraliza la información clave del proyecto para usuarios y contr
 - Si quieres añadir contenido (asignaturas/módulos/preguntas): ve a “Guía para añadir contenido”.
 - Si quieres conocer cambios entre versiones: entra en “Notas de versión”.
 
-Versión actual del proyecto: 2.0.4
+Versión actual del proyecto: 2.0.5
 
 ---
 
