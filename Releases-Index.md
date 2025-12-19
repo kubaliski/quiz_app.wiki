@@ -47,5 +47,5 @@ Breve descripción de los cambios clave de esta versión.
 
 ---
 
-Última actualización: 01-11-2025
+Última actualización: 19-12-2025
 
